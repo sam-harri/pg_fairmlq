@@ -1,0 +1,7 @@
+# pg_fairmlq extension
+comment = 'Fair multi-level queue for multi-tenant applications'
+default_version = '0.1.0'
+relocatable = false
+superuser = false
+requires = 'plpgsql'
+schema = public
