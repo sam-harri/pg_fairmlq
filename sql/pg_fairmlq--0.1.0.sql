@@ -1,3 +1,5 @@
+\echo Use "CREATE EXTENSION pg_fairmlq" to load this file. \quit
+
 CREATE TYPE  @extschema@.job_status AS ENUM ('submitted','assigned','completed', 'failed');
 
 CREATE TABLE @extschema@.mlq_job (
